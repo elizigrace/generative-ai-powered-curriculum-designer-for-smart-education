@@ -173,7 +173,7 @@ Predictions are estimates and recommendations are inspectable rules; neither dia
 
 ## Screenshots and portfolio presentation
 
-Run the local app and capture genuine screenshots of the dashboard, profile, prediction explanation, import report, curriculum studio/review, and quiz results. Do not use synthetic mock screenshots. The repository includes `.gitignore` and `.env.example`; model/database artifacts and secrets are excluded. Review the synthetic-data notice and metrics before publishing. No remote repository is created or pushed by this project.
+Run the local app and capture genuine screenshots of the dashboard, profile, prediction explanation, import report, curriculum studio/review, and quiz results. Do not use synthetic mock screenshots. This repository includes `.gitignore` and `.env.example`; model/database artifacts and secrets are excluded. Review the synthetic-data notice and metrics before changing repository visibility or deploying the app. The prototype has not been deployed.
 
 For an academic presentation: explain the data path from validation through preprocessing and the Random Forest; distinguish a predicted score from an observed score and a rule-based recommendation; show the structured provider interface and local template fallback; then demonstrate curriculum editing, approval, module completion, and quiz scoring. State clearly that the sample and its evaluation metrics are synthetic demonstrations.
 
